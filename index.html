@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky Airlines</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Dancing+Script:wght@400..700&family=Libertinus+Mono&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AU+QLD:wght@100..400&family=Playwrite+VN+Guides&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="list">
+        <img src="Sky logo.png" alt="logo" width="200" height="100">
+        
+        <nav>
+
+             <ul class="header">
+                <li>Book</li>
+                    <li>Manage</li>
+                    <li>Experience</li>
+                <li>
+                    Where we fly</li>
+                <li>Loyalty</li>
+                <li>Help</li>
+            </ul>
+        </nav>
+        <section class="content">
+            <div class="main">
+                <h1 >Welcome to Sky Airlines</h1>
+                <p>Experience the skies like never before with Sky Airlines. We offer a range of services to make your journey comfortable and memorable.</p>
+                <form>
+  <label><input type="radio" name="trip" value="oneway" checked> One Way</label>
+  <label><input type="radio" name="trip" value="roundtrip"> Round Trip</label>
+  <label><input type="radio" name="trip" value="multicity"> Multi-city</label>
+</form>
+                <form class="search-box" id="flightForm">
+    <label for="from">From</label>
+    <input type="text" id="from" placeholder="From" required />
+    <label for="to">To</label>
+    <input type="text" id="to" placeholder="To" required />
+    <label for="date">Date</label>
+    <input type="date" id="date" required />
+    <label for="passengers">Passengers</label>
+    <select id="passengers" required>
+      <option value="">Passengers</option>
+      <option value="1">1 Adult</option>
+      <option value="2">2 Adults</option>
+      <option value="3">3 Adults</option>
+    </select>
+    <button type="submit">Search Flights</button>
+</form>
+                
+                
+        </div>
+        </section>
+       
+    </div>
+    <footer style="text-align: center; padding: 20px; background-color: #f2f2f2;">
+  &copy; 2025 Sky Airlines. Designed & Developed by Adithya Biju.
+</footer>
+
+</body>
+</html>
